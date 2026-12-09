@@ -7,7 +7,7 @@ version     = 1
 
 [[routes]]
 folder = "ytrim1"
-files  = ["meta.toml", "speed.csv", "waypoints.toml", "path.gpx"]
+files  = ["meta.toml", "speed.csv", "waypoints.toml"]
 
 [[links]]
 url  = "http://localhost:8000/more/collection.toml"
