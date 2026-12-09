@@ -11,4 +11,3 @@ files  = ["meta.toml", "speed.csv", "waypoints.toml"]
 
 [[links]]
 url  = "http://localhost:8000/more/collection.toml"
-name = "More web lines (linked from public)"
