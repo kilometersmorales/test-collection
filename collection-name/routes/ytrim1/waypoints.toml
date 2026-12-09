@@ -1,0 +1,13 @@
+[[waypoints]]
+name = "A"
+stop = true
+departure_day_time = "2024-06-01 08:00:00"
+
+[[waypoints]]
+name = "B"
+stop = true
+overshoot = "lenient"
+
+[[waypoints]]
+name = "C"
+stop = true

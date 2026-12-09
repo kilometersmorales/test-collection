@@ -1,0 +1,14 @@
+format_version = 1
+
+[collection]
+name        = "Public test routes"
+description = "ztrim1 served over a public host, to test fetching"
+version     = 1
+
+[[routes]]
+folder = "ytrim1"
+files  = ["meta.toml", "speed.csv", "waypoints.toml", "path.gpx"]
+
+[[links]]
+url  = "http://localhost:8000/more/collection.toml"
+name = "More web lines (linked from public)"

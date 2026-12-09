@@ -1,0 +1,17 @@
+format_version = 1
+
+[meta]
+title          = "ytrim1 (public)"
+author_name    = ""
+author_contact = ""
+author_version = 1
+notes          = ""
+speed_unit     = "kmh"
+distance_unit  = "m"
+gradient_unit  = "percent"
+
+[[video]]
+source_url         = "https://example.invalid/unknown-source"
+source_duration_ms = 364993
+crop_start         = "00:00:20.000"
+crop_end           = "00:05:52.948"
